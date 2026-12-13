@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5000/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Ma'am! | Birthday Wishes Wall</title>
+    <meta name="description" content="A local digital birthday wishes wall where students share heartfelt birthday notes for their teacher.">
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5000/static/assets/favicon.svg">
+    <link rel="stylesheet" href="./Happy Birthday, Ma'am! _ Birthday Wishes Wall_files/style.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <!-- Subtle decorative floating pastel dots -->
+      <div class="ambient-confetti" aria-hidden="true">
+        <span class="confetti-dot confetti-dot--1"></span>
+        <span class="confetti-dot confetti-dot--2"></span>
+        <span class="confetti-dot confetti-dot--3"></span>
+        <span class="confetti-dot confetti-dot--4"></span>
+      </div>
+
+      <!-- Toast Notification -->
+      <div id="toast-region" class="toast-region" role="status" aria-live="polite" hidden="">
+        <div id="toast-card" class="toast toast--success">
+          <span id="toast-icon" class="toast-icon" aria-hidden="true"></span>
+          <div class="toast-body">
+            <p id="toast-title" class="toast-title"></p>
+            <p id="toast-message" class="toast-message"></p>
+          </div>
+          <button id="toast-close" type="button" class="toast-close" aria-label="Dismiss notification">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- SECTION A: HERO -->
+      <header class="hero">
+        <div class="hero-card">
+          <!-- Top Pastel Bunting Garland -->
+          <svg class="hero-bunting" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,4 Q150,36 300,6 T600,6 T900,6 T1200,4" fill="none" stroke="#d8b26e" stroke-width="2" stroke-dasharray="4 4"></path>
+            <polygon points="85,12 105,36 125,12" fill="#f7b7c8"></polygon>
+            <polygon points="185,17 205,40 225,15" fill="#d9c6f7"></polygon>
+            <polygon points="285,9 305,32 325,9" fill="#f3d58d"></polygon>
+            <polygon points="415,17 435,40 455,16" fill="#f7b7c8"></polygon>
+            <polygon points="545,10 565,33 585,9" fill="#d9c6f7"></polygon>
+            <polygon points="685,16 705,39 725,16" fill="#f3d58d"></polygon>
+            <polygon points="815,10 835,33 855,9" fill="#f7b7c8"></polygon>
+            <polygon points="945,17 965,40 985,16" fill="#d9c6f7"></polygon>
+            <polygon points="1075,11 1095,34 1115,10" fill="#f3d58d"></polygon>
+          </svg>
+
+          <div class="hero-orb hero-orb--pink" aria-hidden="true"></div>
+          <div class="hero-orb hero-orb--lavender" aria-hidden="true"></div>
+
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="hero-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                </svg>
+                <span>A Birthday Celebration Book</span>
+              </div>
+
+              <h1 class="hero-title">Happy Birthday, Ma'am! ❤️</h1>
+
+              <p class="hero-subtitle">
+                A little place filled with lots of love, gratitude and wishes.
+              </p>
+
+              <div class="hero-actions">
+                <a id="write-wish-btn" href="http://localhost:5000/#wish-form" class="hero-cta">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 20h9"></path>
+                    <path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"></path>
+                  </svg>
+                  <span>Write a Birthday Wish</span>
+                </a>
+
+                <div class="hero-counter-pill" aria-live="polite">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#d95f82" stroke="#d95f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                  </svg>
+                  <span>
+                    <strong id="hero-wish-count" class="hero-counter-number">28</strong>
+                    <span id="hero-wish-label">wishes shared</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Teacher's Photograph Keepsake Frame -->
+            <div class="hero-photo-wrap">
+              <div class="keepsake-frame-outer">
+                <svg class="floral-accent floral-accent--tl" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                  <circle cx="34" cy="36" r="9" fill="#fadadd"></circle>
+                  <circle cx="46" cy="32" r="8" fill="#e9dcfb"></circle>
+                  <circle cx="40" cy="46" r="8" fill="#fce8b8"></circle>
+                  <circle cx="40" cy="37" r="4.5" fill="#d6a23e"></circle>
+                  <path d="M22 48c3-7 9-10 14-9" stroke="#90b894" stroke-width="2.5" stroke-linecap="round"></path>
+                  <path d="M54 22l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#d6a23e"></path>
+                </svg>
+
+                <svg class="floral-accent floral-accent--br" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                  <circle cx="44" cy="42" r="9" fill="#e9dcfb"></circle>
+                  <circle cx="32" cy="46" r="8" fill="#fadadd"></circle>
+                  <circle cx="40" cy="32" r="8" fill="#fce8b8"></circle>
+                  <circle cx="39" cy="40" r="4.5" fill="#d6a23e"></circle>
+                  <path d="M22 24l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8 1.8-4.2Z" fill="#d95f82" opacity="0.7"></path>
+                </svg>
+
+                <div class="keepsake-card">
+                  <div class="keepsake-photo-box">
+                    <img src="./Happy Birthday, Ma'am! _ Birthday Wishes Wall_files/teacher.jpg" alt="Portrait of our beloved teacher" width="150" height="150" class="keepsake-photo">
+                  </div>
+                  <div class="keepsake-caption">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d95f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+                      <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
+                      <path d="M2 21h20"></path>
+                      <path d="M7 8v3"></path>
+                      <path d="M12 8v3"></path>
+                      <path d="M17 8v3"></path>
+                      <path d="M7 4h.01"></path>
+                      <path d="M12 4h.01"></path>
+                      <path d="M17 4h.01"></path>
+                    </svg>
+                    <span class="keepsake-label">Our Beloved Teacher</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN WORKSPACE -->
+      <main class="main-content">
+        <div class="workspace-grid">
+          <!-- SECTION B: MESSAGE SUBMISSION FORM -->
+          <section id="wish-form" class="form-column" aria-labelledby="wish-form-heading">
+            <div class="form-panel">
+              <div class="section-kicker">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                  <path d="M15.8 9.2a2.5 2.5 0 0 0-3.5 0l-.3.4-.35-.3a2.42 2.42 0 1 0-3.2 3.6l3.6 3.5 3.6-3.5c1.2-1.2 1.1-2.7.2-3.7"></path>
+                </svg>
+                <span>Sign the Guestbook</span>
+              </div>
+
+              <h2 id="wish-form-heading" class="section-heading">
+                Send Your Wishes 💌
+              </h2>
+              <p class="section-description">
+                Every message makes this day a little more special.
+              </p>
+
+              <div id="form-submit-error" class="alert-banner" role="alert" hidden=""></div>
+
+              <form id="birthday-wish-form" class="wish-form" novalidate="">
+                <div class="field-group">
+                  <div class="field-label-row">
+                    <label for="student-name" class="field-label">
+                      Your Name <span class="field-required">*</span>
+                    </label>
+                    <span id="name-counter" class="field-counter">0/60</span>
+                  </div>
+                  <input id="student-name" name="name" type="text" required="" maxlength="60" autocomplete="name" placeholder="e.g., Ananya Sharma" class="field-input">
+                  <p id="student-name-error" class="field-error" hidden=""></p>
+                </div>
+
+                <div class="field-group">
+                  <div class="field-label-row">
+                    <label for="birthday-message" class="field-label">
+                      Your Birthday Message <span class="field-required">*</span>
+                    </label>
+                    <span id="message-counter" class="field-counter">0/500</span>
+                  </div>
+                  <textarea id="birthday-message" name="message" required="" rows="5" maxlength="500" placeholder="Write a warm birthday note, a favorite classroom memory, or a thank-you for Ma'am..." class="field-textarea"></textarea>
+                  <p id="birthday-message-error" class="field-error" hidden=""></p>
+                </div>
+
+                <button id="submit-wish-btn" type="submit" class="submit-btn">
+                  <span id="submit-btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="rgba(255,255,255,0.9)" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                    </svg>
+                  </span>
+                  <span id="submit-btn-text">Send My Wish ❤️</span>
+                </button>
+
+                <p class="form-footnote">
+                  Your note will appear right away on the public birthday wall.
+                </p>
+              </form>
+            </div>
+          </section>
+
+          <!-- SECTION C: BIRTHDAY WISHES WALL -->
+          <section class="wall-section" aria-labelledby="wishes-wall-heading">
+            <div class="wall-header">
+              <div>
+                <div class="section-kicker">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                  </svg>
+                  <span>Student Tribute Wall</span>
+                </div>
+                <h2 id="wishes-wall-heading" class="section-heading section-heading--wall">
+                  Made With Love ❤️
+                </h2>
+                <p class="wall-subtitle">Little messages, big appreciation.</p>
+              </div>
+
+              <div class="wall-controls">
+                <div class="wall-count-pill" aria-live="polite">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  <span id="wall-wish-count-text">
+                    28 Wishes Total
+                  </span>
+                </div>
+
+                <button id="refresh-wishes-btn" type="button" class="refresh-btn">
+                  <svg id="refresh-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                    <path d="M21 3v5h-5"></path>
+                    <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                    <path d="M8 16H3v5"></path>
+                  </svg>
+                  <span id="refresh-btn-text">Refresh</span>
+                </button>
+              </div>
+            </div>
+
+            
+
+            <div id="wall-error-dynamic" class="wall-state-card wall-state-card--error" role="alert" hidden="">
+              <h3 class="wall-state-title">Unable to Load Birthday Wishes</h3>
+              <p id="wall-error-dynamic-message" class="wall-state-text"></p>
+              <button id="retry-dynamic-btn" type="button" class="retry-btn">Try Again</button>
+            </div>
+
+            <div id="empty-state" class="wall-state-card" hidden="">
+              <div class="wall-state-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                </svg>
+              </div>
+              <h3 class="wall-state-title">No Wishes Yet — Be the First!</h3>
+              <p class="wall-state-text">
+                The birthday wall is ready. Share the very first note of gratitude and
+                birthday cheer for Ma'am using the form!
+              </p>
+            </div>
+
+            <div id="wishes-grid" class="wishes-grid">
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthdaybma'sm!
+~ Apka gamer</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AB</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Atharv Bhushan</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:35:42Z">4 Dec 2026, 13:05</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday ma'am!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">SH</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Shivansh</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:34:54Z">4 Dec 2026, 13:04</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy Birthday Ma'am!
+
+Thank you for making me feel comfortable on the first day of school, when I knew no one..
+You were the best class teacher ever and probably would teach English better than Shakespeare in my opinion</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AN</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Ansh</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:34:20Z">4 Dec 2026, 13:04</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Very happy birthday to you ma'am!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AA</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Aahaan</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:32:47Z">4 Dec 2026, 13:02</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">A very happy birthday to the strongest, kindest and the most beautiful girl I ever knew. May you get everything you ever wish for and may your journey ahead is as beautiful as you!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">HM</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Himani Ma'am</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:32:24Z">4 Dec 2026, 13:02</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy Birthday Harmeet Ma'am  Thankyou so much for making my first year so special in this school...</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">MG</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Mishika Gulati</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:29:38Z">4 Dec 2026, 12:59</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">WISHING u a very hbd man</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">LA</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Lakshay</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:27:27Z">4 Dec 2026, 12:57</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Very happy birthday maam</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">VI</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Viyaan</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:27:04Z">4 Dec 2026, 12:57</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">HBD maam</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AY</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Aymen</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:26:17Z">4 Dec 2026, 12:56</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday ma'am !!    
+
+Ma'am mera cake kho gaya Jo aapne diya  tha !
+Happiest birthday !! From best class bhaskara</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">KS</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Karika sharma</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:23:56Z">4 Dec 2026, 12:53</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday ma'am ! Wish you a very joyful day!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">SH</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Shravya</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:21:26Z">4 Dec 2026, 12:51</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy Birthday ma'am</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">SB</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Shaanvi Bhatt</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:18:26Z">4 Dec 2026, 12:48</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday ma'am</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">SH</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Shanaya</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:17:38Z">4 Dec 2026, 12:47</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday to dear ma'am stay blessed.</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">NS</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Nirmala sharma</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:15:44Z">4 Dec 2026, 12:45</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">hbd ma'am may god bless you and have a nice day!!!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AA</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Aarya</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T07:14:42Z">4 Dec 2026, 12:44</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy Birthday ma'am,❤️</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">PN</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Parth Niranjan</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:19:35Z">4 Dec 2026, 11:49</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday Harmeet ma'am , hope you have  a good day.</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">SY</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Shauryansh Yadav</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:17:55Z">4 Dec 2026, 11:47</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday Harmeet Ma'am</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">RC</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Raveesh CHAD</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:05:47Z">4 Dec 2026, 11:35</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy B'day Ma'am!!! Thank you for making our school Class 8th memorable. May your day be filled with happiness.</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">KY</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Kyan</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:04:35Z">4 Dec 2026, 11:34</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy Birthday Harmeet Ma'am !!</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AN</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Anjani</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:03:34Z">4 Dec 2026, 11:33</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday mam</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AR</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Arshika</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T06:00:26Z">4 Dec 2026, 11:30</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">happy birthday mam</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">VE</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">vedanshi</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:59:49Z">4 Dec 2026, 11:29</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Thank you for another good year wish you a very happy birthday</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">MD</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">mishika dubey</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:59:30Z">4 Dec 2026, 11:29</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">a very happy birthday ma'am may your day be filled with happiness</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">AN</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">anvika</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:58:17Z">4 Dec 2026, 11:28</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--blush">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Happy birthday mam, May your day be the best day of your dau</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">PA</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Pavit</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:57:17Z">4 Dec 2026, 11:27</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--lavender">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">hi ma 'am a very happiest birthday to you ,may your day fill with happiness</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">MY</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">myra</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:56:31Z">4 Dec 2026, 11:26</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--cream">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">Thank you soo much ma'am for making my school year so memorable... My memories with my friends sharing gossip with you are the best.. Wish you the happiest birthday</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">PR</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Pratyaksha</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:54:24Z">4 Dec 2026, 11:24</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+                
+                
+                
+                
+                  
+                
+                <article class="wish-card wish-card--peach">
+                  <div>
+                    <div class="wish-card-top">
+                      <span class="wish-quote-mark" aria-hidden="true">“</span>
+                      <span class="wish-sparkle-chip" aria-hidden="true">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                        </svg>
+                      </span>
+                    </div>
+                    <p class="wish-message">happy birthday ma'am</p>
+                  </div>
+                  <footer class="wish-footer">
+                    <div class="wish-avatar" aria-hidden="true">NA</div>
+                    <div class="wish-author-meta">
+                      <p class="wish-author">Navya</p>
+                      
+                        <time class="wish-date" datetime="2026-12-04T05:52:20Z">4 Dec 2026, 11:22</time>
+                      
+                    </div>
+                  </footer>
+                </article>
+              
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- SECTION D: FOOTER -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <p class="footer-credit">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#d95f82" stroke="#d95f82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+            </svg>
+            <span>Made with love by your students. ❤️</span>
+          </p>
+          <p class="footer-signature">Happy Birthday, Ma'am!</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./Happy Birthday, Ma'am! _ Birthday Wishes Wall_files/app.js"></script>
+  
+</body></html>
